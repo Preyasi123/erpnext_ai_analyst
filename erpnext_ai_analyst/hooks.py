@@ -148,23 +148,11 @@ app_license = "mit"
 # Scheduled Tasks
 # ---------------
 
-# scheduler_events = {
-# 	"all": [
-# 		"erpnext_ai_analyst.tasks.all"
-# 	],
-# 	"daily": [
-# 		"erpnext_ai_analyst.tasks.daily"
-# 	],
-# 	"hourly": [
-# 		"erpnext_ai_analyst.tasks.hourly"
-# 	],
-# 	"weekly": [
-# 		"erpnext_ai_analyst.tasks.weekly"
-# 	],
-# 	"monthly": [
-# 		"erpnext_ai_analyst.tasks.monthly"
-# 	],
-# }
+scheduler_events = {
+	"daily_long": [
+		"erpnext_ai_analyst.analyst.runner.run_daily_brief",
+	],
+}
 
 # Testing
 # -------

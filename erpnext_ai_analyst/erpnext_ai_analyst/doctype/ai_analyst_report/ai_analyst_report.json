@@ -1,0 +1,164 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:AIA-{YY}{MM}{DD}-{####}",
+ "creation": "2026-05-20 11:57:26.368649",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "report_date",
+  "period",
+  "column_break_hkjn",
+  "status",
+  "model_used",
+  "narrative_section",
+  "narrative",
+  "metrics_section",
+  "metrics_json",
+  "usage_section",
+  "input_tokens",
+  "output_tokens",
+  "column_break_usage",
+  "cache_read_tokens",
+  "cache_creation_tokens",
+  "error_section_section",
+  "error_log"
+ ],
+ "fields": [
+  {
+   "fieldname": "report_date",
+   "fieldtype": "Date",
+   "in_standard_filter": 1,
+   "label": "Report Date"
+  },
+  {
+   "default": "Daily",
+   "fieldname": "period",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Period",
+   "options": "Daily\nWeekly\nManual"
+  },
+  {
+   "fieldname": "column_break_hkjn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Pending\nCompleted\nFailed"
+  },
+  {
+   "fieldname": "model_used",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "Model",
+   "read_only": 1
+  },
+  {
+   "fieldname": "narrative_section",
+   "fieldtype": "Section Break",
+   "label": "Business Brief"
+  },
+  {
+   "fieldname": "narrative",
+   "fieldtype": "Long Text",
+   "label": "Narrative",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "metrics_section",
+   "fieldtype": "Section Break",
+   "label": "Input Metrics"
+  },
+  {
+   "fieldname": "metrics_json",
+   "fieldtype": "Code",
+   "label": "Metrics (JSON)",
+   "options": "JSON",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "usage_section",
+   "fieldtype": "Section Break",
+   "label": "Token Usage"
+  },
+  {
+   "fieldname": "input_tokens",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Input Tokens",
+   "read_only": 1
+  },
+  {
+   "fieldname": "output_tokens",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Output Tokens",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_usage",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cache_read_tokens",
+   "fieldtype": "Int",
+   "label": "Cache Read Tokens",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cache_creation_tokens",
+   "fieldtype": "Int",
+   "label": "Cache Creation Tokens",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "collapsible_depends_on": "eval:doc.status=='Failed'",
+   "fieldname": "error_section_section",
+   "fieldtype": "Section Break",
+   "label": "Error Section"
+  },
+  {
+   "fieldname": "error_log",
+   "fieldtype": "Code",
+   "label": "Error Log",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-20 17:00:52.221009",
+ "modified_by": "Administrator",
+ "module": "ERPNext AI Analyst",
+ "name": "AI Analyst Report",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

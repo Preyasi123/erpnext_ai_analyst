@@ -1,0 +1,142 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-20 12:13:44.705715",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "model",
+  "column_break_ebwl",
+  "api_key",
+  "recipient_emails",
+  "analysis_modules_section",
+  "enable_inventory",
+  "enable_sales",
+  "column_break_vaeb",
+  "enable_finance",
+  "enable_customers",
+  "last_run_section",
+  "last_run_at",
+  "last_run_status",
+  "column_break_elmw",
+  "last_report"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "default": "claude-sonnet-4-6",
+   "fieldname": "model",
+   "fieldtype": "Select",
+   "label": "Model",
+   "options": "claude-sonnet-4-6\nclaude-opus-4-7\nclaude-haiku-4-5-20251001"
+  },
+  {
+   "fieldname": "column_break_ebwl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Anthropic key (sk-ant-...). Stored encrypted.",
+   "fieldname": "api_key",
+   "fieldtype": "Password",
+   "label": "Anthropic API Key"
+  },
+  {
+   "fieldname": "recipient_emails",
+   "fieldtype": "Small Text",
+   "label": "Recipient Emails"
+  },
+  {
+   "fieldname": "analysis_modules_section",
+   "fieldtype": "Section Break",
+   "label": "Analysis Modules"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_inventory",
+   "fieldtype": "Check",
+   "label": "Inventory Intelligence"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_sales",
+   "fieldtype": "Check",
+   "label": "Sales Intelligence"
+  },
+  {
+   "fieldname": "column_break_vaeb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_finance",
+   "fieldtype": "Check",
+   "label": "Financial Snapshot"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_customers",
+   "fieldtype": "Check",
+   "label": "Customer Insights"
+  },
+  {
+   "fieldname": "last_run_section",
+   "fieldtype": "Section Break",
+   "label": "Last Run"
+  },
+  {
+   "fieldname": "last_run_at",
+   "fieldtype": "Datetime",
+   "label": "Last Run At",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_run_status",
+   "fieldtype": "Data",
+   "label": "Last Run Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_elmw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_report",
+   "fieldtype": "Link",
+   "label": "Last Report",
+   "options": "AI Analyst Report",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-05-20 12:13:44.807953",
+ "modified_by": "Administrator",
+ "module": "ERPNext AI Analyst",
+ "name": "AI Analyst Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
